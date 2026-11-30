@@ -5,3 +5,5 @@ https://creativecommons.org/publicdomain/zero/1.0/
 Source: https://github.com/sfzinstruments/virtuosity_drums
 https://versilian-studios.com/virtuosity-drums/
 Selected mid and lo-fi microphone recordings; filenames adapted, source audio bytes unchanged. Playback gain, duration and velocity mapping are adjusted by Diggz Drums.
+
+Vintage (hybrid) kit: kick and snare recordings from Big Rusty Drums, Karoryfer Samples, CC0 1.0. Remaining percussion uses the Virtuosity Drums samples credited above. https://github.com/sfzinstruments/karoryfer.big-rusty-drums
