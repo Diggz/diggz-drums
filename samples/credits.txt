@@ -1,0 +1,7 @@
+Diggz Drums Acoustic kit
+Samples: Virtuosity Drums, Versilian Studios and Karoryfer Samples. Performed by Austin McMahon, recorded at Virtuosity Musical Instruments, Boston.
+License: CC0 1.0 Universal (public domain dedication).
+https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://github.com/sfzinstruments/virtuosity_drums
+https://versilian-studios.com/virtuosity-drums/
+Selected mid and lo-fi microphone recordings; filenames adapted, source audio bytes unchanged. Playback gain, duration and velocity mapping are adjusted by Diggz Drums.
